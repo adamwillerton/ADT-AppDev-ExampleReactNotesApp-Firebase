@@ -222,7 +222,7 @@ Vite builds the app into static HTML, CSS and JS. Firestore is called straight f
    | Setting | Value |
    | --- | --- |
    | **Branch** | `main` |
-   | **Root Directory** | *(leave blank)* |
+   | **Root Directory** | `notes-app/` |
    | **Build Command** | `npm install && npm run build` |
    | **Publish Directory** | `dist` |
 
