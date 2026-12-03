@@ -328,23 +328,9 @@ Vite builds the app into static HTML, CSS and JS. Firestore is called straight f
 
 ---
 
-## 🎓 Learning exercises
-
-Ideas for extending the app in class:
-
-1. **Beginner:** Show a count of open and done notes above the list.
-2. **Beginner:** Add a **Clear done** button that deletes every completed note.
-3. **Intermediate:** Add inline editing using `updateDoc` on the `text` field.
-4. **Intermediate:** Move the Firestore logic into a `useNotes()` custom hook.
-5. **Advanced:** Add Google sign-in with Firebase Authentication and make each user's notes private, with matching security rules.
-6. **Advanced:** Write tests for the filter logic with Vitest.
-
----
-
 ## 👤 Author
 
 **Adam Willerton**, Software & Technology Tutor, BPP
-GitHub: [@adamwillerton](https://github.com/adamwillerton)
 
 ## 📄 Licence
 
