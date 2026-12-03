@@ -4,7 +4,7 @@ A small, real-time notes / to-do web app built with **React 18**, **Vite 5** and
 
 It's a teaching demo for software and app development learners. It's small enough to read in one sitting, but it still uses a real cloud database and deploys to a real host.
 
-> **Live demo:** [Add Render URL, e.g. https://your-app-name.onrender.com]
+> **Live URL:** [Add Render URL, e.g. https://your-app-name.onrender.com]
 
 ---
 
