@@ -2,8 +2,6 @@
 
 A small, real-time notes / to-do web app built with **React 18**, **Vite 5** and **Google Firebase Cloud Firestore**. Notes are saved in a cloud database, so they're still there after a refresh, and they **update live across every open browser tab and device**.
 
-It's a teaching demo for software and app development learners. It's small enough to read in one sitting, but it still uses a real cloud database and deploys to a real host.
-
 > **Live URL:** [Add Render URL, e.g. https://your-app-name.onrender.com]
 
 ---
