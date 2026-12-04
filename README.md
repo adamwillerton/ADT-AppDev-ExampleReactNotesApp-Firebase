@@ -1,8 +1,7 @@
 
  ```mermaid
 graph TD
-    UI[Frontend UI - React app in browser] -->|1. Loads app files from|
-    Server[Render - static hosting]
+    UI[Frontend UI - React app in browser] -->|1. Loads app files from|Server[Render - static hosting]
     UI -->|2. Reads/writes notes directly| DB[(Firebase Firestore)]
 ```
 
