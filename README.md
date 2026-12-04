@@ -1,3 +1,16 @@
+
+ ```mermaid
+graph TD
+    UI[Frontend UI - React app in browser] -->|1. Loads app files from| 
+Server[Render - static hosting]
+    UI -->|2. Reads/writes notes directly| DB[(Firebase Firestore)]
+```
+
+
+
+
+
+
 # 📝 Notes App (React + Vite + Firebase)
 
 A small, real-time notes / to-do web app built with **React 18**, **Vite 5** and **Google Firebase Cloud Firestore**. Notes are saved in a cloud database, so they're still there after a refresh, and they **update live across every open browser tab and device**.
